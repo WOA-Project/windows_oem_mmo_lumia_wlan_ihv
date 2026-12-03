@@ -1,0 +1,5 @@
+LIBRARY wlan_ihv
+EXPORTS
+    Dot11ExtIhvGetVersionInfo=RecoveredVersion_100080bc @1
+    Dot11ExtIhvInitService=RecoveredInitService_10007f7c @2
+    DllMain @3
